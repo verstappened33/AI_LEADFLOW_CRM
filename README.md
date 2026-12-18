@@ -1,65 +1,68 @@
-# Agentic Lead Automation System — Step 1: Lead Intake & Normalization
+# LeadFlow AI — Agentic Lead Automation CRM
 
-Modular FastAPI backend for ingesting, validating, normalizing, and deduplicating leads from simulated Instagram webhooks and website forms.
+End-to-end agentic lead automation platform (**Capture → Qualify → Store → Score → Act**) with a live **React + TypeScript CRM Dashboard**, **FastAPI** backend, **Gemini (`gemini-3.1-flash-lite`)** structured qualification, and **Supabase PostgreSQL** persistence.
 
-> **Scope (Step 1 only):** Lead Intake & Normalization. AI qualification, lead scoring, Supabase integration, and frontend are intentionally excluded at this stage.
+- **Live CRM Dashboard (Vercel)**: https://ai-leadflow-crm.vercel.app
+- **Live FastAPI Backend & Swagger Docs (Render)**: https://ai-leadflow-crm.onrender.com/docs
 
-## Tech Stack
+---
 
-- **Python 3.11+** (tested on Python 3.13)
-- **FastAPI** + **Pydantic v2**
-- **Pytest** + **HTTPX**
-- **In-memory repository** behind an abstract `LeadRepository` interface (ready for Supabase in a later stage)
+## Architecture & Submission Deliverables
 
-## Endpoints
+| Deliverable | Location |
+|---|---|
+| **Workflow Diagram** | [docs/WORKFLOW_DIAGRAM.md](docs/WORKFLOW_DIAGRAM.md) |
+| **Versioned Prompt Pack (`v1.0.0` & `v1.1.0`)** | [docs/PROMPT_PACK.md](docs/PROMPT_PACK.md) |
+| **One-Page Scoring Rubric** | [docs/SCORING_ENGINE.md](docs/SCORING_ENGINE.md) |
+| **Evaluation Report (45 Live Leads)** | [docs/EVALUATION_REPORT.md](docs/EVALUATION_REPORT.md) & [eval/README.md](eval/README.md) |
+| **Action & Routing Engine** | [docs/ACTION_ROUTING_ENGINE.md](docs/ACTION_ROUTING_ENGINE.md) |
+| **CRM Dashboard Guide** | [docs/DASHBOARD.md](docs/DASHBOARD.md) |
+| **Mini PRD** | [docs/MINI_PRD.md](docs/MINI_PRD.md) |
+| **Engineering Reflection** | [docs/REFLECTION.md](docs/REFLECTION.md) |
 
-- `POST /api/v1/leads/instagram` — Ingest simulated Instagram webhook-style lead payload (Step 1)
-- `POST /api/v1/leads/website` — Ingest website form lead payload (Step 1)
-- `POST /api/v1/leads/{lead_id}/qualify` — AI lead qualification via Gemini (Step 2)
-- `POST /api/v1/leads/{lead_id}/score` — Deterministic lead scoring & ICP classification (Step 4)
-- `POST /api/v1/leads/{lead_id}/recommend-action` — Deterministic action recommendation (Step 5)
-- `GET /api/v1/leads/{lead_id}/actions` — List actions for a lead (Step 5)
-- `GET /api/v1/actions/pending` — List pending approval actions (Step 5)
-- `GET /api/v1/actions/{action_id}` — Action details & transition history (Step 5)
-- `POST /api/v1/actions/{action_id}/approve` — Approve pending action (Step 5)
-- `POST /api/v1/actions/{action_id}/reject` — Reject pending action (Step 5)
-- `POST /api/v1/actions/{action_id}/execute` — Atomically execute approved action via adapter (Step 5)
-- `GET /health` — Health check
-- `GET /docs` — Swagger UI interactive API documentation
+---
+
+## Key Highlights & Verified Results
+
+- **95 / 95 Automated Tests Passing** (`pytest` covering Steps 1–7 + Evaluation Suite).
+- **45-Lead Live Gemini Evaluation (`gemini-3.1-flash-lite`, `lead-qualification-v1.1.0`)**:
+  - **97.78%** End-to-End Accuracy (up from 88.89% baseline `v1.0.0`)
+  - **0.9784** Macro F1 | **1.0000** HOT-Lead Recall | **0.8889** Review-Required F1
+  - **0 / 4** Prompt-Injection Vulnerabilities | **0 / 45** API failures
+- **Database-Enforced State Machine**: PostgreSQL triggers + `SECURITY DEFINER` RPC (`transition_lead_action`) enforce `PENDING_APPROVAL → APPROVED → EXECUTING → EXECUTED` with RLS and append-only audit trails (`lead_action_transitions` + `lead_events`).
+
+---
 
 ## Local Setup & Run
 
 ```powershell
-# Activate virtual environment
-.\.venv\Scripts\Activate.ps1
+# 1. Backend (Python 3.11+)
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+copy .env.example .env   # Fill in SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, GEMINI_API_KEY
+.\.venv\Scripts\uvicorn.exe app.main:app --reload
 
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the API server
-uvicorn app.main:app --reload
-```
-
-Open Swagger UI at: `http://127.0.0.1:8000/docs`
-
-## Running Tests
-
-```powershell
-# Backend + Evaluation tests
-.\.venv\Scripts\python.exe -m pytest
-
-# Frontend TypeScript + Vite production build
-cd frontend
-npm install
-npm run build
-```
-
-## CRM Dashboard (`frontend/`)
-
-```powershell
+# 2. Frontend (Node 20+)
 cd frontend
 npm install
 npm run dev
 ```
 
-Open `http://127.0.0.1:5173` while FastAPI is running on `http://127.0.0.1:8000`. See [docs/DASHBOARD.md](docs/DASHBOARD.md) for details.
+Open `http://127.0.0.1:5173` (CRM Dashboard) and `http://127.0.0.1:8000/docs` (Swagger UI).
+
+## Running Tests & Evaluation
+
+```powershell
+# Full backend + evaluation test suite (95 tests)
+.\.venv\Scripts\python.exe -m pytest
+
+# Offline deterministic evaluation (zero API cost)
+.\.venv\Scripts\python.exe -m eval.runners.run_evaluation --mode offline
+
+# Live Gemini evaluation (45 leads)
+.\.venv\Scripts\python.exe -m eval.runners.run_evaluation --mode live --prompt-version lead-qualification-v1.1.0
+```
+
+## Key Assumptions & AI Assistant Disclosure
+- **Assumptions**: Simulated Instagram webhooks (no Meta Business API approval required), draft-only email execution (`email_sent=False`), neutral `10/20` business-fit score when no ICP profile is configured, and dev-only reviewer header (`X-Dev-Actor-Id`, blocked with `401` in `APP_ENV=production`).
+- **AI Coding Assistant Disclosure**: Built with **Antigravity** (AI coding assistant) for scaffolding, test generation, and iterative refactoring; all architecture decisions, SQL hardening, evaluation audits, and live verifications were reviewed and validated end-to-end.
