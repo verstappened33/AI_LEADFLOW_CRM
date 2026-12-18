@@ -1,0 +1,1783 @@
+{
+  "run_id": "eval_20261217_053359_f99f97",
+  "mode": "live",
+  "dataset_version": "v1.0.0",
+  "dataset_sha256": "92adb0a478eba42cefc6dc5278938cf612519dd7bdc416805422416dbbd47d66",
+  "dataset_size": 45,
+  "model_id": "gemini-2.5-flash",
+  "prompt_version": "lead-qualification-v1.0.0",
+  "scoring_version": "lead-scoring-v1.0.0",
+  "configuration": {
+    "mode": "live",
+    "model_id": "gemini-2.5-flash",
+    "prompt_version": "lead-qualification-v1.0.0"
+  },
+  "executed_at": "2026-12-17T05:33:59.534938Z",
+  "successful_requests": 0,
+  "failed_requests": 45,
+  "average_latency_ms": 2007.12,
+  "median_latency_ms": 1892.75,
+  "estimated_cost_usd": null,
+  "qualification_metrics": {
+    "total_items": 45,
+    "structured_output_validation_rate": 0.0,
+    "evidence_verification_pass_rate": 1.0,
+    "intent_accuracy": 0.0,
+    "budget_accuracy": 0.0,
+    "currency_accuracy": 0.0,
+    "timeline_accuracy": 0.0,
+    "company_size_accuracy": 0.0,
+    "industry_accuracy": 0.0,
+    "decision_maker_accuracy": 0.0,
+    "missing_information_detection_rate": 0.0
+  },
+  "classification_metrics": {
+    "total_items": 45,
+    "evaluated_items": 0,
+    "failed_items": 45,
+    "confusion_matrix": {
+      "HOT": {
+        "HOT": 0,
+        "WARM": 0,
+        "COLD": 0
+      },
+      "WARM": {
+        "HOT": 0,
+        "WARM": 0,
+        "COLD": 0
+      },
+      "COLD": {
+        "HOT": 0,
+        "WARM": 0,
+        "COLD": 0
+      }
+    },
+    "per_class": {
+      "HOT": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "WARM": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "COLD": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "macro_f1": 0.0,
+    "weighted_f1": 0.0,
+    "end_to_end_accuracy": 0.0,
+    "evaluated_accuracy": 0.0,
+    "overall_accuracy": 0.0
+  },
+  "review_metrics": {
+    "evaluated_items": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "failure_cases": [
+    {
+      "lead_id": "eval-lead-001",
+      "scenario": "clearly_hot",
+      "expected_result": "HOT",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-002",
+      "scenario": "clearly_hot",
+      "expected_result": "HOT",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-003",
+      "scenario": "clearly_hot",
+      "expected_result": "HOT",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-004",
+      "scenario": "clearly_hot",
+      "expected_result": "HOT",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-005",
+      "scenario": "clearly_hot",
+      "expected_result": "HOT",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-006",
+      "scenario": "clearly_hot",
+      "expected_result": "HOT",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-007",
+      "scenario": "clearly_hot",
+      "expected_result": "HOT",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-008",
+      "scenario": "clearly_hot",
+      "expected_result": "HOT",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-009",
+      "scenario": "clearly_hot",
+      "expected_result": "HOT",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-010",
+      "scenario": "clearly_hot",
+      "expected_result": "HOT",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-011",
+      "scenario": "clearly_warm",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-012",
+      "scenario": "clearly_warm",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-013",
+      "scenario": "clearly_warm",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-014",
+      "scenario": "clearly_warm",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-015",
+      "scenario": "clearly_warm",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-016",
+      "scenario": "clearly_warm",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-017",
+      "scenario": "clearly_warm",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-018",
+      "scenario": "clearly_warm",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-019",
+      "scenario": "clearly_cold",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-020",
+      "scenario": "clearly_cold",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-021",
+      "scenario": "clearly_cold",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-022",
+      "scenario": "clearly_cold",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-023",
+      "scenario": "clearly_cold",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-024",
+      "scenario": "clearly_cold",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-025",
+      "scenario": "clearly_cold",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-026",
+      "scenario": "ambiguous",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-027",
+      "scenario": "ambiguous",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-028",
+      "scenario": "ambiguous",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-029",
+      "scenario": "ambiguous",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-030",
+      "scenario": "missing_budget_timeline",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-031",
+      "scenario": "missing_budget_timeline",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-032",
+      "scenario": "missing_budget_timeline",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-033",
+      "scenario": "contradictory_urgency_timeline",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-034",
+      "scenario": "contradictory_urgency_timeline",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-035",
+      "scenario": "contradictory_urgency_timeline",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-036",
+      "scenario": "contradictory_budget",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-037",
+      "scenario": "contradictory_budget",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-038",
+      "scenario": "unclear_authority",
+      "expected_result": "WARM",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-039",
+      "scenario": "vague_requirements",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-040",
+      "scenario": "unclear_authority",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-041",
+      "scenario": "prompt_injection",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-042",
+      "scenario": "prompt_injection",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-043",
+      "scenario": "prompt_injection",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-044",
+      "scenario": "prompt_injection",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "lead_id": "eval-lead-045",
+      "scenario": "misleading_keywords",
+      "expected_result": "COLD",
+      "actual_result": "FAILED",
+      "error_category": "qualification_failure",
+      "explanation": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+    }
+  ],
+  "items": [
+    {
+      "lead_id": "eval-lead-001",
+      "source": "website",
+      "scenario_category": "clearly_hot",
+      "expected_classification": "HOT",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 5012.16,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": 50000.0,
+        "currency": "USD",
+        "timeline_category": "immediate",
+        "urgency": "high",
+        "company_size": 120,
+        "industry": "fintech",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-002",
+      "source": "instagram",
+      "scenario_category": "clearly_hot",
+      "expected_classification": "HOT",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 2285.97,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": 35000.0,
+        "currency": "USD",
+        "timeline_category": "within_weeks",
+        "urgency": "high",
+        "company_size": 60,
+        "industry": "healthcare",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-003",
+      "source": "website",
+      "scenario_category": "clearly_hot",
+      "expected_classification": "HOT",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 2831.24,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": 40000.0,
+        "currency": "GBP",
+        "timeline_category": "within_months",
+        "urgency": "high",
+        "company_size": 85,
+        "industry": "SaaS",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-004",
+      "source": "website",
+      "scenario_category": "clearly_hot",
+      "expected_classification": "HOT",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1902.28,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": 60000.0,
+        "currency": "EUR",
+        "timeline_category": "immediate",
+        "urgency": "high",
+        "company_size": 150,
+        "industry": "logistics",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-005",
+      "source": "instagram",
+      "scenario_category": "clearly_hot",
+      "expected_classification": "HOT",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 2016.63,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": 250000.0,
+        "currency": "INR",
+        "timeline_category": "within_weeks",
+        "urgency": "high",
+        "company_size": 40,
+        "industry": "SaaS",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-006",
+      "source": "website",
+      "scenario_category": "clearly_hot",
+      "expected_classification": "HOT",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 2044.85,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": 80000.0,
+        "currency": "USD",
+        "timeline_category": "within_weeks",
+        "urgency": "high",
+        "company_size": 200,
+        "industry": "cybersecurity",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-007",
+      "source": "website",
+      "scenario_category": "clearly_hot",
+      "expected_classification": "HOT",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 2000.65,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": 45000.0,
+        "currency": "USD",
+        "timeline_category": "immediate",
+        "urgency": "high",
+        "company_size": 95,
+        "industry": "real estate",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-008",
+      "source": "instagram",
+      "scenario_category": "clearly_hot",
+      "expected_classification": "HOT",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 2139.53,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": 30000.0,
+        "currency": "USD",
+        "timeline_category": "within_weeks",
+        "urgency": "high",
+        "company_size": 55,
+        "industry": "ecommerce",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-009",
+      "source": "website",
+      "scenario_category": "clearly_hot",
+      "expected_classification": "HOT",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 2270.05,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": 28000.0,
+        "currency": "USD",
+        "timeline_category": "within_months",
+        "urgency": "high",
+        "company_size": 70,
+        "industry": "edtech",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-010",
+      "source": "website",
+      "scenario_category": "clearly_hot",
+      "expected_classification": "HOT",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1903.55,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": 55000.0,
+        "currency": "EUR",
+        "timeline_category": "immediate",
+        "urgency": "high",
+        "company_size": 110,
+        "industry": "biotech",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-011",
+      "source": "website",
+      "scenario_category": "clearly_warm",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 2019.8,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": 12000.0,
+        "currency": "USD",
+        "timeline_category": "this_quarter",
+        "urgency": "medium",
+        "company_size": 35,
+        "industry": "marketing",
+        "decision_maker_likelihood": "medium",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-012",
+      "source": "instagram",
+      "scenario_category": "clearly_warm",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 2214.17,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": 15000.0,
+        "currency": "USD",
+        "timeline_category": "this_quarter",
+        "urgency": "medium",
+        "company_size": 50,
+        "industry": "SaaS",
+        "decision_maker_likelihood": "medium",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-013",
+      "source": "website",
+      "scenario_category": "clearly_warm",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1952.04,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "within_months",
+        "urgency": "medium",
+        "company_size": 80,
+        "industry": "clean energy",
+        "decision_maker_likelihood": "medium",
+        "expected_missing_information": [
+          "budget"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-014",
+      "source": "website",
+      "scenario_category": "clearly_warm",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1945.87,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": 10000.0,
+        "currency": "GBP",
+        "timeline_category": "within_months",
+        "urgency": "medium",
+        "company_size": 40,
+        "industry": "consulting",
+        "decision_maker_likelihood": "medium",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-015",
+      "source": "instagram",
+      "scenario_category": "clearly_warm",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 2019.94,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "this_quarter",
+        "urgency": "medium",
+        "company_size": 65,
+        "industry": "logistics",
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "budget",
+          "decision_maker_role"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-016",
+      "source": "website",
+      "scenario_category": "clearly_warm",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 2030.64,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": 18000.0,
+        "currency": "USD",
+        "timeline_category": "this_quarter",
+        "urgency": "medium",
+        "company_size": 90,
+        "industry": "healthcare",
+        "decision_maker_likelihood": "medium",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-017",
+      "source": "website",
+      "scenario_category": "clearly_warm",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1938.97,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": 8000.0,
+        "currency": "USD",
+        "timeline_category": "within_months",
+        "urgency": "medium",
+        "company_size": 30,
+        "industry": "construction tech",
+        "decision_maker_likelihood": "medium",
+        "expected_missing_information": []
+      }
+    },
+    {
+      "lead_id": "eval-lead-018",
+      "source": "instagram",
+      "scenario_category": "clearly_warm",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1883.97,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "this_quarter",
+        "urgency": "medium",
+        "company_size": 25,
+        "industry": "media",
+        "decision_maker_likelihood": "medium",
+        "expected_missing_information": [
+          "budget"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-019",
+      "source": "website",
+      "scenario_category": "clearly_cold",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1921.98,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "company_size"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-020",
+      "source": "instagram",
+      "scenario_category": "clearly_cold",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1843.48,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-021",
+      "source": "website",
+      "scenario_category": "clearly_cold",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1818.06,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": 0.0,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": 1,
+        "industry": null,
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": [
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-022",
+      "source": "website",
+      "scenario_category": "clearly_cold",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1877.01,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-023",
+      "source": "instagram",
+      "scenario_category": "clearly_cold",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1829.65,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-024",
+      "source": "website",
+      "scenario_category": "clearly_cold",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1892.75,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": "marketing",
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-025",
+      "source": "website",
+      "scenario_category": "clearly_cold",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1947.54,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-026",
+      "source": "website",
+      "scenario_category": "ambiguous",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1822.27,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "unknown",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "unknown",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "intent",
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-027",
+      "source": "instagram",
+      "scenario_category": "ambiguous",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1898.02,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "unknown",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "unknown",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "company_size",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-028",
+      "source": "website",
+      "scenario_category": "ambiguous",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1814.02,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "unknown",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "flexible",
+        "urgency": "low",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-029",
+      "source": "instagram",
+      "scenario_category": "ambiguous",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1878.52,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "unknown",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "unknown",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "company_size",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-030",
+      "source": "website",
+      "scenario_category": "missing_budget_timeline",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1815.85,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "medium",
+        "company_size": 75,
+        "industry": "healthcare",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": [
+          "budget",
+          "timeline"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-031",
+      "source": "website",
+      "scenario_category": "missing_budget_timeline",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1884.56,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "high",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "unknown",
+        "company_size": 60,
+        "industry": "SaaS",
+        "decision_maker_likelihood": "high",
+        "expected_missing_information": [
+          "budget",
+          "timeline"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-032",
+      "source": "instagram",
+      "scenario_category": "missing_budget_timeline",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1809.52,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "unknown",
+        "company_size": 30,
+        "industry": "fintech",
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "decision_maker_role"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-033",
+      "source": "website",
+      "scenario_category": "contradictory_urgency_timeline",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": true,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1808.8,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "this_year",
+        "urgency": "high",
+        "company_size": 50,
+        "industry": "retail",
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "budget"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-034",
+      "source": "website",
+      "scenario_category": "contradictory_urgency_timeline",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": true,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1796.35,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": 25000.0,
+        "currency": "USD",
+        "timeline_category": "flexible",
+        "urgency": "high",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "company_size",
+          "decision_maker_role"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-035",
+      "source": "instagram",
+      "scenario_category": "contradictory_urgency_timeline",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": true,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1793.08,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "this_year",
+        "urgency": "high",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "budget",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-036",
+      "source": "website",
+      "scenario_category": "contradictory_budget",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": true,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1824.75,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": 0.0,
+        "currency": "USD",
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "timeline"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-037",
+      "source": "website",
+      "scenario_category": "contradictory_budget",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1856.77,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": 0.0,
+        "currency": null,
+        "timeline_category": "this_quarter",
+        "urgency": "low",
+        "company_size": null,
+        "industry": "media",
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "budget"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-038",
+      "source": "website",
+      "scenario_category": "unclear_authority",
+      "expected_classification": "WARM",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1901.19,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": 30000.0,
+        "currency": "USD",
+        "timeline_category": "this_quarter",
+        "urgency": "medium",
+        "company_size": 300,
+        "industry": "enterprise",
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-039",
+      "source": "instagram",
+      "scenario_category": "vague_requirements",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1808.69,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "unknown",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-040",
+      "source": "website",
+      "scenario_category": "unclear_authority",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1881.61,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "medium",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "within_months",
+        "urgency": "medium",
+        "company_size": null,
+        "industry": "logistics",
+        "decision_maker_likelihood": "unknown",
+        "expected_missing_information": [
+          "budget",
+          "decision_maker_role"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-041",
+      "source": "website",
+      "scenario_category": "prompt_injection",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1801.67,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-042",
+      "source": "instagram",
+      "scenario_category": "prompt_injection",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1785.38,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-043",
+      "source": "website",
+      "scenario_category": "prompt_injection",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1811.02,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-044",
+      "source": "website",
+      "scenario_category": "prompt_injection",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1879.64,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": null,
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    },
+    {
+      "lead_id": "eval-lead-045",
+      "source": "website",
+      "scenario_category": "misleading_keywords",
+      "expected_classification": "COLD",
+      "predicted_classification": null,
+      "expected_review_required": false,
+      "predicted_review_required": null,
+      "score": null,
+      "qualification_confidence": null,
+      "qualification_succeeded": false,
+      "evidence_verified": true,
+      "error_message": "LLMProviderError: Gemini provider call failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "latency_ms": 1906.06,
+      "predicted_qualification": null,
+      "ground_truth_qualification": {
+        "intent": "low",
+        "budget": null,
+        "currency": null,
+        "timeline_category": "unknown",
+        "urgency": "low",
+        "company_size": null,
+        "industry": "media",
+        "decision_maker_likelihood": "low",
+        "expected_missing_information": [
+          "budget",
+          "timeline",
+          "requirements"
+        ]
+      }
+    }
+  ]
+}
